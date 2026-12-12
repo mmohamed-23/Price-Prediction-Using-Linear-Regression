@@ -1,0 +1,7 @@
+# Only the app, its data and setup files are tracked
+*
+!.gitignore
+!firstapp_copy.py
+!advertising (1).csv
+!USA_Housing (1).csv
+!requirements.txt
